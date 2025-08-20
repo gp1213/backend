@@ -1,0 +1,21 @@
+{
+  "name": "backend-web-dev-simplified",
+  "version": "1.0.0",
+  "description": "backend website",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "devStart": "nodemon server.js"
+  },
+  "author": "gp",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-ejs-layouts": "^2.5.1",
+    "mongoose": "^8.17.2"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.1"
+  }
+}
